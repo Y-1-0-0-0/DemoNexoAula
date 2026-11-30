@@ -133,3 +133,5 @@ Cualquier evolución hacia un entorno de producción deberá contemplar una arqu
 ## 10. Instalacion
 
 Para ejecutar la versión local se requiere un servidor HTTP que permita servir los archivos estáticos y realizar solicitudes mediante Fetch API. La configuración del servidor queda fuera del alcance de esta versión demo.
+
+Si tienes conocimientos sobre clonar repositorios de github, esta version demostrativa esta abierta para que puedas modificarla y utilizarla si te es de utilidad, no busco contribucion para este proyecto, no trabajes sobre este repositorio sin antes hacer un fork. Cualquier contribucion (Pull request) a este proyecto sera ignorada, esto solo es una version Demo del proyecto.
