@@ -189,6 +189,8 @@ Se establece una organización de ramas con las siguientes responsabilidades:
 | `main` | Versiones estables y publicables. |
 | `develop` | Integración del desarrollo activo. |
 | `feature/*` | Desarrollo de funcionalidades o modificaciones específicas. |
+| `chore/*` | Mantenimiento del codigo, parches o correcciones menores. |
+| `docs/*` | Adicion o edicion de archivos relacionados con documentacion del proyecto. |
 
 Se procura utilizar commits descriptivos que permitan identificar el propósito de cada modificación.
 
