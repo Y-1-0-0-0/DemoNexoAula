@@ -9,7 +9,7 @@ El proyecto considera las necesidades de usuarios en etapas tempranas de alfabet
 Su propósito es facilitar el acceso a contenidos educativos desde un punto centralizado, ofreciendo una experiencia de navegación consistente para alumnos y docentes, independientemente de las diferencias entre navegadores o motores de búsqueda.
 
 El proyecto busca facilitar el trabajo docente, permitiendo que tanto el maestro como los alumnos accedan rápidamente y al unísono a los recursos en línea, sin depender de búsquedas manuales o enlaces dispersos.  
-De esta forma, se aprovecha eal maximo el tiempo de navegación y se garantiza un acceso simultáneo al material educativo.
+De esta forma, se aprovecha al maximo el tiempo de navegación y se garantiza un acceso simultáneo al material educativo.
 
 ## Estado del proyecto
 
@@ -23,6 +23,7 @@ Esta publicación corresponde a una versión preliminar de NexoAula, destinada e
 
 No requiere instalación de librerías, frameworks o dependencias externas.  
 Requiere de un servidor web para su correcta visualizacion.
+No necesitas configurar nada extra ni instalar el proyecto, puedes ver una demostracion de funcionamiento en el siguiente enlace alojado en Github Pages: [Ver Demostracion]()
 
 ## Objetivo general
 
@@ -46,7 +47,20 @@ No obstante, su estructura permite contemplar una futura evolución hacia un ent
 - **Base de datos:** almacenamiento persistente y centralizado de la información.
 - **Panel de administración:** gestión de usuarios, recursos educativos y configuración de la plataforma.
 
+## Galeria del proyecto
+Aqui unas imagenes que demuestran el proyecto siendo utilizado en un entorno escolar real con usuarios finales.
+
+| Menu Principal|Actividades dentro de un grado especifico |
+|---|---|
+|![Menu principal](docs/imagesdemo/menu-principal.jpg)| ![Actividades quinto grado](docs/imagesdemo/actividades-5-grado.jpg) |
+
+
 ## Documentacion del proyecto
+
+- **Documentacion tecnica:** Puedes encontrarla dentro de la carpeta [docs/](docs/), puedes utilizar esta [pagina](https://markdown.es/) para visualizar los archivos con el formato _Markdown_.
+- **Documentacion de usuario:** Debido a que este es una demostracion de un proyecto que se encuentra en desarrollo privado, no considero necesario detallar los manuales de usuario, sin embargo, dejo aqui un breve video donde se explica a brevedad el uso de esta version demostrativa en un entorno real. 
+---
+**Uso en un entorno real del sitio web NexoAula.**[![Miniatura del vídeo](https://img.youtube.com/vi/tI77xDjGOlk/maxresdefault.jpg)](https://youtu.be/tI77xDjGOlk)
 
 ## ✍️ Autor
 
