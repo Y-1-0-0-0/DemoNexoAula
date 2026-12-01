@@ -23,6 +23,7 @@ Esta publicación corresponde a una versión preliminar de NexoAula, destinada e
 
 No requiere instalación de librerías, frameworks o dependencias externas.  
 Requiere de un servidor web para su correcta visualizacion.
+No necesitas configurar nada extra ni instalar el proyecto, puedes ver una demostracion de funcionamiento en el siguiente enlace alojado en Github Pages: [Ver Demostracion]()
 
 ## Objetivo general
 
@@ -45,6 +46,14 @@ No obstante, su estructura permite contemplar una futura evolución hacia un ent
 - **Autenticación:** identificación y gestión de usuarios.
 - **Base de datos:** almacenamiento persistente y centralizado de la información.
 - **Panel de administración:** gestión de usuarios, recursos educativos y configuración de la plataforma.
+
+## Galeria del proyecto
+Aqui unas imagenes que demuestran el proyecto siendo utilizado en un entorno escolar real con usuarios finales.
+
+| Menu Principal|Actividades dentro de un grado especifico |
+|---|---|
+|![Menu principal](docs/imagesdemo/menu-principal.jpg)| ![Actividades quinto grado](docs/imagesdemo/actividades-5-grado.jpg) |
+
 
 ## Documentacion del proyecto
 
