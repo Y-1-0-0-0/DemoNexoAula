@@ -23,7 +23,7 @@ Esta publicación corresponde a una versión preliminar de NexoAula, destinada e
 
 No requiere instalación de librerías, frameworks o dependencias externas.  
 Requiere de un servidor web para su correcta visualizacion.
-No necesitas configurar nada extra ni instalar el proyecto, puedes ver una demostracion de funcionamiento en el siguiente enlace alojado en Github Pages: [Ver Demostracion]()
+No necesitas configurar nada extra ni instalar el proyecto, puedes ver una demostracion de funcionamiento en el siguiente enlace alojado en Github Pages: [Ver Demostracion](https://y-1-0-0-0.github.io/DemoNexoAula/index.html)
 
 ## Objetivo general
 
