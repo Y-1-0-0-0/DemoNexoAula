@@ -8,12 +8,12 @@
             "A": [],
             "B": [
                 {
-                    "name": "",
-                    "curp": ""
+                    "name": "ejemplo",
+                    "curp": "curpdeejemplo"
                 },
                 {
-                    "name": "",
-                    "curp": ""
+                    "name": "nombredelalumno",
+                    "curp": "curp"
                 }
             ]
         },
