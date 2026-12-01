@@ -9,7 +9,7 @@ El proyecto considera las necesidades de usuarios en etapas tempranas de alfabet
 Su propósito es facilitar el acceso a contenidos educativos desde un punto centralizado, ofreciendo una experiencia de navegación consistente para alumnos y docentes, independientemente de las diferencias entre navegadores o motores de búsqueda.
 
 El proyecto busca facilitar el trabajo docente, permitiendo que tanto el maestro como los alumnos accedan rápidamente y al unísono a los recursos en línea, sin depender de búsquedas manuales o enlaces dispersos.  
-De esta forma, se aprovecha eal maximo el tiempo de navegación y se garantiza un acceso simultáneo al material educativo.
+De esta forma, se aprovecha al maximo el tiempo de navegación y se garantiza un acceso simultáneo al material educativo.
 
 ## Estado del proyecto
 
